@@ -1,0 +1,10 @@
+streamlit==1.52.2
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.8
+scikit-learn==1.8.0
+xgboost==3.1.2
+joblib==1.5.3
+shap==0.50.0
+imbalanced-learn==0.14.1
+seaborn==0.13.2
